@@ -15,9 +15,9 @@
 
 <body>
 
+    <!-- ========== HERO (fills exactly one screen) ========== -->
 
-
-    <header class="top">
+    <header class="top" id="top">
 
         <section class="glass">
 
@@ -28,11 +28,11 @@
                 <ul>
                     <li><a href="#">Home</a></li>
                     <li><a href="#">About</a></li>
-                    <li><a href="#">Milk</a></li>
+                    <li><a href="#milk">Milk</a></li>
                     <li><a href="#">Contact</a></li>
                 </ul>
 
-                <img src="C:/Users/Muneeb/Downloads/sketch15.jpeg" alt="Profile">
+                <img src="images/sketch15.jpeg" alt="Profile">
 
             </nav>
 
@@ -43,12 +43,14 @@
 
             </div>
 
+            <!-- MUSIC -->
             <div class="music-box">
-    <audio controls loop>
-        <source src="C:\Users\Muneeb\AppData\Local\CapCut\User Data\Projects\com.lveditor.draft\1207\Resources\videoAlg\2f1ac189e31d7addba98c60f43eba981_0_40133333.mp4" type="audio/mpeg">
-    </audio>
-    <p>Click here to feel it</p>
-</div>
+                <audio controls loop>
+                    <source src="music/song.mp3" type="audio/mpeg">
+                </audio>
+                <p>Click here to feel it</p>
+            </div>
+
             <div class="icons">
 
                 <ul>
@@ -63,6 +65,9 @@
 
     </header>
 
+
+    <!-- ========== GALLERY ========== -->
+
     <section class="physique" id="milk">
 
         <h1 class="choose reveal">Chooser of Milk 🥛</h1>
@@ -76,17 +81,16 @@
 
             <div class="front">
 
-                <img src="D:\project.2 photos\front1.jpeg" alt="Dead Pose">
-                <img src="D:\project.2 photos\front2.jpeg" alt="Dead Pose">
-                <img src="D:\project.2 photos\front4.jpeg" alt="Dead Pose">
+                <img src="images/front1.jpeg" alt="Dead Pose">
+                <img src="images/front2.jpeg" alt="Dead Pose">
+                <img src="images/front4.jpeg" alt="Dead Pose">
 
             </div>
 
         </div>
 
 
-      <!-- Foodie -->
-
+        <!-- FOODIE -->
 
         <div class="mii reveal">
 
@@ -94,16 +98,16 @@
 
             <div class="abs">
 
-                <img src="D:\project.2 photos\abs1.jpeg" alt="Foodie">
-                <img src="D:\project.2 photos\abs2.jpeg" alt="Foodie">
-                <img src="D:\project.2 photos\abs3.jpeg" alt="Foodie">
+                <img src="images/abs1.jpeg" alt="Foodie">
+                <img src="images/abs2.jpeg" alt="Foodie">
+                <img src="images/abs3.jpeg" alt="Foodie">
 
             </div>
 
         </div>
 
 
-        <!-- BACK -->
+        <!-- DEMON -->
 
         <div class="mii reveal">
 
@@ -111,28 +115,31 @@
 
             <div class="back">
 
-                <img src="D:\project.2 photos\back2.jpeg" alt="Demon">
-                <img src="D:\project.2 photos\back3.jpeg" alt="Demon" class="pos-top">
-                <img src="D:\project.2 photos\back4.jpeg" alt="Demon">
-             
+                <img src="images/back2.jpeg" alt="Demon">
+                <img src="images/back3.jpeg" alt="Demon" class="pos-top">
+                <img src="images/back4.jpeg" alt="Demon">
+
             </div>
 
         </div>
+
 
         <!-- CENTER TEXT -->
 
         <p class="note reveal">Relax and take notes</p>
 
-       
+
+        <!-- SHOULDER -->
+
         <div class="mii reveal">
 
-            <h2>shoulder</h2>
+            <h2>Shoulder</h2>
 
             <div class="shoulder">
 
-                <img src="D:\project.2 photos\back1.jpeg"alt="shoulder">
-                <img src="D:\project.2 photos\shoulder2.jpeg" alt="shoulder">
-                <img src="D:\project.2 photos\shoulder4.jpeg" alt="shoulder">
+                <img src="images/back1.jpeg" alt="Shoulder">
+                <img src="images/shoulder2.jpeg" alt="Shoulder">
+                <img src="images/shoulder4.jpeg" alt="Shoulder">
 
             </div>
 
@@ -141,7 +148,68 @@
     </section>
 
 
-  <script>
+    <!-- ========== FOOTER ========== -->
+
+    <footer class="footer">
+
+        <div class="foot-panel1">
+            <a href="#top">Back to Top</a>
+        </div>
+
+        <div class="foot-panel2">
+
+            <div class="ul">
+                <h3>About Mii</h3>
+                <a href="#">Handsome</a>
+                <a href="#">Artist</a>
+                <a href="#">Cool</a>
+                <a href="#">Eggs</a>
+            </div>
+
+            <div class="ul">
+                <h3>Explore</h3>
+                <a href="#">Never Happening</a>
+                <a href="#">Never Happening</a>
+                <a href="#">Never Happening</a>
+                <a href="#">Never Happening</a>
+            </div>
+
+            <div class="ul">
+                <h3>Customer Support</h3>
+                <a href="#">FAQs</a>
+                <a href="#">Shipping Information</a>
+                <a href="#">Returns &amp; Refunds</a>
+                <a href="#">Track Your Order</a>
+            </div>
+
+            <div class="ul">
+                <h3>Follow Mii</h3>
+                <a href="#">Instagram</a>
+                <a href="#">Facebook</a>
+                <a href="#">Pinterest</a>
+                <a href="#">YouTube</a>
+            </div>
+
+        </div>
+
+        <div class="foot-panel3"></div>
+
+        <div class="foot-panel4">
+            <div class="pages">
+                <a>Conditions of Use</a>
+                <a>Privacy Notice</a>
+                <a>My Ad Privacy Choices</a>
+            </div>
+            <div class="copyright">
+                © 2026 Mii. All Rights Reserved.
+            </div>
+        </div>
+
+    </footer>
+
+
+    <!-- Fade each block in when it scrolls into view -->
+    <script>
         const items = document.querySelectorAll('.reveal');
 
         const observer = new IntersectionObserver((entries) => {
@@ -155,61 +223,6 @@
 
         items.forEach((el) => observer.observe(el));
     </script>
-<footer class="footer">
 
-    <div class="foot-panel1">
-    <a href="#top">Back to Top</a>
-</div>
-    <div class="foot-panel2">
-
-        <ul class="ul">
-            <h3>About Mii</h3>
-            <a href="#">Handsome</a>
-            <a href="#"> Artist</a>
-            <a href="#">Cool</a>
-            <a href="#">Eggs</a>
-        </ul>
-
-        <ul class="ul">
-            <h3>Explore</h3>
-            <a href="#">Never Happening</a>
-            <a href="#">Never Happening</a>
-            <a href="#">Never Happening</a>
-            <a href="#">Never Happening</a>
-        </ul>
-
-        <ul class="ul">
-            <h3>Customer Support</h3>
-            <a href="#">FAQs</a>
-            <a href="#">Shipping Information</a>
-            <a href="#">Returns & Refunds</a>
-            <a href="#">Track Your Order</a>
-        </ul>
-
-        <ul class="ul">
-            <h3>Follow Mii</h3>
-            <a href="#">Instagram</a>
-            <a href="#">Facebook</a>
-            <a href="#">Pinterest</a>
-            <a href="#">YouTube</a>
-        </ul>
-
-    </div>
-
-   <div class="foot-panel3">
-    <div class="logo"></div>
-   </div>
-            <div class="foot-panel4">
-                <div class="pages">
-                    <a>Condition os Uses</a>
-                    <a>Privacy Notice</a>
-                    <a>My Add Privacy Choices</a>
-                </div>
-                 <div class="copyright"> 
-                    © 2026 Mii. All Rights Reserved.
-                </div>
-            </div>
-</footer>
-   
 </body>
 </html>
