@@ -15,7 +15,7 @@ html {
 body {
     min-height: 100vh;
     background: url("bg1.jpeg") center / cover fixed;
-    background-color: #111;
+    backdrop-filter: blur(8px);
 }
 
 /* ================= HERO SECTION ================= */
