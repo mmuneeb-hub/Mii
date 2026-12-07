@@ -1,0 +1,382 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    min-height: 100vh;
+    /* put bg1.jpeg inside your images/ folder */
+    background: url("D:project.2 photos/bg1.jpeg") center/cover fixed;
+    backdrop-filter: blur(8px);
+}
+
+/* ================= HERO WRAPPER =================
+   Makes the first screen exactly one viewport tall,
+   so the beige section only appears after you scroll. */
+
+.top {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+
+.glass {
+    width: 1030px;
+    height: 620px;
+    max-width: 100%;
+    margin: 40px auto;
+    background-image: url("D:project.2 photos/bg1.jpeg");
+    background-position: center;
+    background-size: cover;
+    box-shadow: 0 0 12px white;
+    position: relative;
+}
+
+
+
+nav {
+    display: flex;
+    align-items: center;
+    padding: 30px 4%;
+}
+
+.logo {
+    font-size: 22px;
+    color: white;
+    cursor: pointer;
+    transition: 0.1s;
+}
+
+.logo:hover {
+    color: red;
+}
+
+
+nav ul {
+    flex: 1;
+    text-align: right;
+}
+
+nav ul li {
+    list-style: none;
+    display: inline-block;
+    margin: 0 20px;
+    transition: 0.1 ease-in-out;
+}
+
+nav ul li:hover {
+    border-bottom: 3px solid white;
+}
+
+nav ul li a {
+    text-decoration: none;
+    font-size: 15px;
+    color: white;
+    font-weight: bold;
+}
+
+nav img {
+    width: 40px;
+    height: 40px;
+    object-fit: cover;
+    border-radius: 50%;
+    cursor: pointer;
+    margin-left: 10px;
+   
+}
+
+img:hover {
+    border: 2px solid red;
+}
+
+
+
+.hero {
+    margin-top: 200px;
+    margin-left: 110px;
+}
+
+.hero h3 {
+    color: wheat;
+    font-size: 20px;
+    font-weight: 100;
+    font-style: italic;
+    letter-spacing: 1px;
+}
+
+.hero h1 {
+    font-family: serif;
+    font-size: 110px;
+    letter-spacing: 8px;
+    opacity: 0.7;
+    font-style: italic;
+    
+    background-image: linear-gradient( maroon, red, maroon, red, maroon );
+
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+
+
+.icons {
+    position: absolute;
+    bottom: 20px;
+    right: 40px;
+}
+
+.icons ul {
+    display: flex;
+    gap: 20px;
+}
+
+.icons ul li {
+    list-style: none;
+}
+
+.icons ul li i {
+    color: white;
+    font-size: 25px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.icons ul li i:hover {
+    color: red;
+}
+
+.physique {
+    width: 100%;
+    min-height: 100vh;
+
+    background-color: #344221;
+
+    padding: 70px 6% 90px;
+
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+}
+
+/* ================= MAIN HEADING ================= */
+
+.physique .choose {
+    color: #4a0d0d;               /* was white: invisible on beige */
+    font-family: serif;
+    font-size: 55px;
+    font-style: italic;
+    font-weight: normal;
+    letter-spacing: 3px;
+
+    text-align: center;
+
+    margin: 0 0 60px;
+}
+
+/* ================= CATEGORY ================= */
+
+.mii {
+    width: 100%;
+    margin-bottom: 55px;
+}
+
+.mii h2 {
+    color: wheat;              /* was white */
+    font-family: serif;
+    font-size: 27px;
+    font-weight: normal;
+    font-style: italic;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 20px;
+}
+
+/* ================= THREE IMAGES ================= */
+
+.front,
+.shoulder,
+.back,
+.abs {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    width: 100%;
+}
+
+/* ================= IMAGE STYLING ================= */
+
+.physique .mii img {
+    width: 100%;
+    height: 380px;
+
+    object-fit: cover;
+    object-position:top 20%;
+    border-radius: 15%;
+    border: none;
+
+    display: block;
+    margin: 0;
+
+    cursor: pointer;
+
+    transition: 0.3s ease;
+}
+
+
+
+.physique .mii img:hover {
+    transform: scale(1.02);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+}
+
+/* ================= SCROLL REVEAL ================= */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.reveal.show {
+    opacity: 1;
+    transform: none;
+}
+
+
+.physique .mii img.pos-top {
+    object-position: center 15%;
+    
+}
+
+.footer{
+    margin-top:15px;
+}
+
+.foot-panel1 {
+    background-color:wheat;
+    color: #5c311c;
+    height:50px ;
+    display:flex ;
+    justify-content:center ;
+    align-items:center ;
+    font-size: 0.90rem;
+}
+
+.foot-panel2 {
+    background-color: #5c311c;
+    color:white ;
+    height: 300px;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.ul {
+    margin: 20px;
+}
+
+.ul a {
+    display: flex;
+    font-size: 0.85rem;
+    margin-top: 30px;
+    color: #dddd;
+}
+
+.foot-panel3 {
+     background-color: #5c311c;
+    color:white ;
+    border-top: 2px solid slategray;
+    height: 70px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+
+
+.foot-panel4 {
+     background-color: #780000;
+    color:white ;
+    height: 80px;
+    font-size: 0.75rem;
+    text-align: center;
+    /* display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+*/
+}
+
+.pages {
+    padding-top: 22px;
+}
+
+.copyright {
+    padding-top: 13px;
+}
+
+/* ================= MUSIC PLAYER ================= */
+
+.music-box {
+    position: fixed;
+    top: 15px;
+    right: 20px;
+    z-index: 1000;
+    
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+}
+
+.music-box audio {
+    width: 140px;
+    height: 40px;
+   filter: sepia(1) saturate(2) hue-rotate(35deg) brightness(0.8);
+}
+
+.music-box p {
+    color: wheat;
+    font-family: serif;
+    font-style: italic;
+    font-size: 18px;
+    letter-spacing: 1px;
+    text-shadow: 0 0 6px black;
+}
+
+@media (max-width: 650px) {
+    .music-box {
+        top: 10px;
+        right: 10px;
+    }
+
+    .music-box audio {
+        width: 190px;
+       
+    }
+
+    .music-box p {
+        font-size: 12px;
+    }
+}
+
+.note {
+    text-align: center;
+    color: red;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 44px;
+    /* font-style: italic; */
+    letter-spacing: 3px;
+
+    margin: 20px 0 70px;
+}
