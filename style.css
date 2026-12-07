@@ -1,3 +1,4 @@
+/* ================= GENERAL ================= */
 
 * {
     margin: 0;
@@ -12,14 +13,13 @@ html {
 
 body {
     min-height: 100vh;
-    /* put bg1.jpeg inside your images/ folder */
-    background: url("D:project.2 photos/bg1.jpeg") center/cover fixed;
+    background: url("images/bg1.jpeg") center/cover fixed;
     backdrop-filter: blur(8px);
 }
 
 /* ================= HERO WRAPPER =================
    Makes the first screen exactly one viewport tall,
-   so the beige section only appears after you scroll. */
+   so the gallery only appears after you scroll. */
 
 .top {
     min-height: 100vh;
@@ -28,21 +28,23 @@ body {
     justify-content: center;
 }
 
-
+/* ================= HERO BOX ================= */
 
 .glass {
     width: 1030px;
     height: 620px;
     max-width: 100%;
     margin: 40px auto;
-    background-image: url("D:project.2 photos/bg1.jpeg");
+
+    background-image: url("images/bg1.jpeg");
     background-position: center;
     background-size: cover;
+
     box-shadow: 0 0 12px white;
     position: relative;
 }
 
-
+/* ================= NAVBAR ================= */
 
 nav {
     display: flex;
@@ -61,7 +63,6 @@ nav {
     color: red;
 }
 
-
 nav ul {
     flex: 1;
     text-align: right;
@@ -71,7 +72,7 @@ nav ul li {
     list-style: none;
     display: inline-block;
     margin: 0 20px;
-    transition: 0.1 ease-in-out;
+    transition: 0.1s ease-in-out;
 }
 
 nav ul li:hover {
@@ -92,14 +93,13 @@ nav img {
     border-radius: 50%;
     cursor: pointer;
     margin-left: 10px;
-   
 }
 
 img:hover {
     border: 2px solid red;
 }
 
-
+/* ================= HERO TEXT ================= */
 
 .hero {
     margin-top: 200px;
@@ -120,15 +120,15 @@ img:hover {
     letter-spacing: 8px;
     opacity: 0.7;
     font-style: italic;
-    
-    background-image: linear-gradient( maroon, red, maroon, red, maroon );
+
+    background-image: linear-gradient(maroon, red, maroon, red, maroon);
 
     background-clip: text;
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
 }
 
-
+/* ================= SOCIAL ICONS ================= */
 
 .icons {
     position: absolute;
@@ -156,6 +156,8 @@ img:hover {
     color: red;
 }
 
+/* ================= GALLERY SECTION ================= */
+
 .physique {
     width: 100%;
     min-height: 100vh;
@@ -172,7 +174,7 @@ img:hover {
 /* ================= MAIN HEADING ================= */
 
 .physique .choose {
-    color: #4a0d0d;               /* was white: invisible on beige */
+    color: wheat;
     font-family: serif;
     font-size: 55px;
     font-style: italic;
@@ -192,7 +194,7 @@ img:hover {
 }
 
 .mii h2 {
-    color: wheat;              /* was white */
+    color: wheat;
     font-family: serif;
     font-size: 27px;
     font-weight: normal;
@@ -222,7 +224,7 @@ img:hover {
     height: 380px;
 
     object-fit: cover;
-    object-position:top 20%;
+    object-position: top 20%;
     border-radius: 15%;
     border: none;
 
@@ -234,11 +236,26 @@ img:hover {
     transition: 0.3s ease;
 }
 
-
-
 .physique .mii img:hover {
     transform: scale(1.02);
     box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+}
+
+/* change the position of one picture only */
+.physique .mii img.pos-top {
+    object-position: center 15%;
+}
+
+/* ================= CENTER TEXT ================= */
+
+.note {
+    text-align: center;
+    color: red;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 44px;
+    letter-spacing: 3px;
+
+    margin: 20px 0 70px;
 }
 
 /* ================= SCROLL REVEAL ================= */
@@ -254,32 +271,33 @@ img:hover {
     transform: none;
 }
 
+/* ================= FOOTER ================= */
 
-.physique .mii img.pos-top {
-    object-position: center 15%;
-    
-}
-
-.footer{
-    margin-top:15px;
+.footer {
+    margin-top: 15px;
 }
 
 .foot-panel1 {
-    background-color:wheat;
-    color: #5c311c;
-    height:50px ;
-    display:flex ;
-    justify-content:center ;
-    align-items:center ;
+    background-color: wheat;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
     font-size: 0.90rem;
+}
+
+.foot-panel1 a {
+    color: #5c311c;
+    text-decoration: none;
 }
 
 .foot-panel2 {
     background-color: #5c311c;
-    color:white ;
-    height: 300px;
+    color: white;
+    min-height: 300px;
     display: flex;
     justify-content: space-evenly;
+    flex-wrap: wrap;
 }
 
 .ul {
@@ -290,35 +308,34 @@ img:hover {
     display: flex;
     font-size: 0.85rem;
     margin-top: 30px;
-    color: #dddd;
+    color: #dddddd;
+    text-decoration: none;
+}
+
+.ul a:hover {
+    color: white;
 }
 
 .foot-panel3 {
-     background-color: #5c311c;
-    color:white ;
+    background-color: #5c311c;
     border-top: 2px solid slategray;
     height: 70px;
-    display: flex;
-    justify-content: space-evenly;
-    align-items: center;
 }
 
-
-
 .foot-panel4 {
-     background-color: #780000;
-    color:white ;
+    background-color: #780000;
+    color: white;
     height: 80px;
     font-size: 0.75rem;
     text-align: center;
-    /* display: flex;
-    justify-content: space-evenly;
-    align-items: center;
-*/
 }
 
 .pages {
     padding-top: 22px;
+}
+
+.pages a {
+    margin: 0 10px;
 }
 
 .copyright {
@@ -332,7 +349,7 @@ img:hover {
     top: 15px;
     right: 20px;
     z-index: 1000;
-    
+
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -342,7 +359,7 @@ img:hover {
 .music-box audio {
     width: 140px;
     height: 40px;
-   filter: sepia(1) saturate(2) hue-rotate(35deg) brightness(0.8);
+    filter: sepia(1) saturate(2) hue-rotate(35deg) brightness(0.8);
 }
 
 .music-box p {
@@ -354,29 +371,85 @@ img:hover {
     text-shadow: 0 0 6px black;
 }
 
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 1100px) {
+
+    .glass {
+        width: 90%;
+    }
+
+    .hero h1 {
+        font-size: 85px;
+    }
+
+    .physique {
+        padding: 55px 4%;
+    }
+}
+
 @media (max-width: 650px) {
+
+    .glass {
+        height: 550px;
+    }
+
+    nav {
+        padding: 20px 3%;
+    }
+
+    nav ul li {
+        margin: 0 5px;
+    }
+
+    nav ul li a {
+        font-size: 11px;
+    }
+
+    .hero {
+        margin-left: 25px;
+        margin-top: 180px;
+    }
+
+    .hero h1 {
+        font-size: 45px;
+        letter-spacing: 2px;
+    }
+
+    .physique {
+        padding: 40px 15px;
+    }
+
+    .physique .choose {
+        font-size: 34px;
+    }
+
+    .mii h2 {
+        font-size: 21px;
+    }
+
+    .front,
+    .shoulder,
+    .back,
+    .abs {
+        gap: 10px;
+    }
+
+    .physique .mii img {
+        height: 180px;
+    }
+
+    .note {
+        font-size: 26px;
+        margin: 10px 0 45px;
+    }
+
     .music-box {
         top: 10px;
         right: 10px;
     }
 
-    .music-box audio {
-        width: 190px;
-       
-    }
-
     .music-box p {
         font-size: 12px;
     }
-}
-
-.note {
-    text-align: center;
-    color: red;
-    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
-    font-size: 44px;
-    /* font-style: italic; */
-    letter-spacing: 3px;
-
-    margin: 20px 0 70px;
 }
